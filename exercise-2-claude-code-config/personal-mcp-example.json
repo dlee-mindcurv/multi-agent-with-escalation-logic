@@ -1,0 +1,15 @@
+// Personal, experimental MCP servers live in ~/.claude.json on each developer's
+// machine. They are NEVER committed. Example content for that file:
+{
+  "mcpServers": {
+    "my-experimental-tool": {
+      "command": "node",
+      "args": ["/Users/me/projects/experimental-mcp/dist/index.js"],
+      "env": {
+        "EXPERIMENTAL_KEY": "sk-local-xxxx"
+      }
+    }
+  }
+}
+// Project-scoped .mcp.json and personal ~/.claude.json servers are merged
+// at session start — both are available simultaneously.

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/mcp.json",
+  "mcpServers": {
+    "team-knowledge-base": {
+      "command": "npx",
+      "args": ["-y", "@example/team-kb-mcp", "--workspace", "${WORKSPACE_ID}"],
+      "env": {
+        "KB_API_KEY": "${KB_API_KEY}",
+        "KB_BASE_URL": "${KB_BASE_URL:-https://kb.internal.example.com}"
+      }
+    },
+    "postgres-readonly": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "${DATABASE_URL_READONLY}"]
+    }
+  }
+}
